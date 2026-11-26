@@ -1,4 +1,10 @@
-TORQO 0.8.14 (testversie)
+TORQO 0.8.15 (testversie)
+
+- Verkoopprijs in een offerte: bij een auto uit de voorraad is de verkoopprijs altijd de vraagprijs. Wijzigen doe je bij de auto in Voorraad of in Autotelex; in de offerte geef je korting. Wijzigt de prijs in de voorraad of Autotelex, dan krijgen de openstaande offertes voor die auto de nieuwe prijs vanzelf.
+- Na de koopovereenkomst ligt de prijs vast: van een verkochte auto kan de vraagprijs niet meer gewijzigd worden.
+- Pakketten: wat niet in uw pakket zit, staat er met een label Compleet of Pro, met uitleg wat het doet en hoe u overstapt. Bij Instellingen → Licentie en pc's ziet u welk pakket u heeft. Bestaande licenties en demolicenties houden alles.
+
+In 0.8.14:
 
 - Nieuw: prijskaarten voor de showroom. Op het scherm van een auto staat de knop Prijskaart, met vier soorten kaarten: Fotokaart (grote foto, voor achter de voorruit), Specificatiekaart (alle gegevens en opties), Grote kaart (A4 liggend, leesbaar op afstand) en Showroom-sticker (prijs en bouwjaar extra groot, met je afleverpakketten). Met je eigen logo, adres en huiskleur.
 - Opties bij een auto: vul ze in bij Wijzigen → Opties en technische gegevens, één per regel. Zet een * voor een belangrijke optie, dan komt die groter op de kaart. Op het prijskaartscherm vink je uit wat niet op de kaart hoeft.
