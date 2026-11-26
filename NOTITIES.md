@@ -1,4 +1,12 @@
-TORQO 0.8.13 (testversie)
+TORQO 0.8.14 (testversie)
+
+- Nieuw: prijskaarten voor de showroom. Op het scherm van een auto staat de knop Prijskaart, met vier soorten kaarten: Fotokaart (grote foto, voor achter de voorruit), Specificatiekaart (alle gegevens en opties), Grote kaart (A4 liggend, leesbaar op afstand) en Showroom-sticker (prijs en bouwjaar extra groot, met je afleverpakketten). Met je eigen logo, adres en huiskleur.
+- Opties bij een auto: vul ze in bij Wijzigen → Opties en technische gegevens, één per regel. Zet een * voor een belangrijke optie, dan komt die groter op de kaart. Op het prijskaartscherm vink je uit wat niet op de kaart hoeft.
+- QR-code op de prijskaart: vul de link naar de auto op je website in.
+- Voorraad → Prijskaarten: alle auto's in de showroom. Auto's zonder prijskaart, of waarvan de prijs na het printen is gewijzigd, staan bovenaan en zijn alvast aangevinkt; zo print je de hele stapel in één keer.
+- Kenteken opzoeken bij de RDW vult nu ook carrosserie, cilinders, motorinhoud, verbruik, CO₂ en trekgewicht in.
+
+In 0.8.13:
 
 - Abonnement: de licentie wordt vanzelf verlengd. Vanaf 14 dagen voor het einde haalt TORQO zelf een verlengde licentiecode op bij de licentieserver; een ander pakket of extra pc's komen ook zo mee. Bij Instellingen → Licentie en pc's staat tot wanneer er betaald is, met de knop Nu controleren.
 - Nieuw pakket Werkplaats Solo: voor garages zonder autoverkoop. TORQO toont dan alleen de werkplaats, klanten en de handleiding; de werkplaats staat vanzelf aan.
