@@ -1,4 +1,11 @@
-TORQO 0.8.16
+TORQO 0.8.17
+
+- Prijskaarten: de opties komen vanzelf uit Autotelex (opties, pakketten en accessoires). Onderscheidende opties en de highlights uit je advertentie komen groot op de kaart. Pas je de opties zelf aan, dan blijven jouw aanpassingen staan.
+- Uit Autotelex en de RDW komen nu ook carrosserie, cilinders, motorinhoud, vermogen, verbruik, CO₂, trekgewicht, bekleding en energielabel (als ze nog leeg zijn).
+- Voorraad importeren uit een CSV-bestand (Voorraad → Importeren), voor bedrijven zonder Autotelex-koppeling.
+- Foto van de auto: een koopovereenkomst kan alleen met een foto. Heeft een auto uit Autotelex nog geen foto, dan haalt TORQO hem bij het openen van de offerte vanzelf op.
+
+In 0.8.16:
 
 - Klaar om te laten zien: het label TEST naast het logo is weg, en onder het logo staat nu "Software voor autobedrijven".
 - Teksten noemen het archief nu overal bij de juiste naam: OneDrive → TORQO archief.

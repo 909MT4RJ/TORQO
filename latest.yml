@@ -1,8 +1,8 @@
-version: 0.8.16
+version: 0.8.17
 files:
-  - url: TORQO-Setup-0.8.16.exe
-    sha512: WaP0FE9Sd7TJ3SOMVgA9H6FEkYnJjGYzAIAAJQf2wPjnXfBXnJWL4m/KS7wQ/32A2c0ihol9ad9HaqJXhG9BEQ==
-    size: 98611094
-path: TORQO-Setup-0.8.16.exe
-sha512: WaP0FE9Sd7TJ3SOMVgA9H6FEkYnJjGYzAIAAJQf2wPjnXfBXnJWL4m/KS7wQ/32A2c0ihol9ad9HaqJXhG9BEQ==
-releaseDate: '2026-11-27T11:42:27.254Z'
+  - url: TORQO-Setup-0.8.17.exe
+    sha512: aQFD1F56MxIF1K2Jk9SPBcG0ySflf1UK4nDkmdChkP1swMKu52rcXP6e0mugVmj/pGyKFRmCBn60M+/xwgChJw==
+    size: 98615908
+path: TORQO-Setup-0.8.17.exe
+sha512: aQFD1F56MxIF1K2Jk9SPBcG0ySflf1UK4nDkmdChkP1swMKu52rcXP6e0mugVmj/pGyKFRmCBn60M+/xwgChJw==
+releaseDate: '2026-11-27T13:04:59.423Z'
