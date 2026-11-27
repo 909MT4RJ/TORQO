@@ -1,4 +1,10 @@
-TORQO 0.8.15 (testversie)
+TORQO 0.8.16
+
+- Klaar om te laten zien: het label TEST naast het logo is weg, en onder het logo staat nu "Software voor autobedrijven".
+- Teksten noemen het archief nu overal bij de juiste naam: OneDrive → TORQO archief.
+- Afleveringen in de Outlook-agenda krijgen de categorie "TORQO aflevering".
+
+In 0.8.15:
 
 - Verkoopprijs in een offerte: bij een auto uit de voorraad is de verkoopprijs altijd de vraagprijs. Wijzigen doe je bij de auto in Voorraad of in Autotelex; in de offerte geef je korting. Wijzigt de prijs in de voorraad of Autotelex, dan krijgen de openstaande offertes voor die auto de nieuwe prijs vanzelf.
 - Na de koopovereenkomst ligt de prijs vast: van een verkochte auto kan de vraagprijs niet meer gewijzigd worden.
