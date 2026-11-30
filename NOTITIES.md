@@ -1,4 +1,10 @@
-TORQO 0.8.17
+TORQO 0.8.18
+
+- Offerte en koopovereenkomst: wat er in het afleverpakket zit, staat er nu als duidelijk lijstje met vinkjes onder (APK, op naam stellen, brandstof, garantie enzovoort).
+- Koopovereenkomst: bij de handtekeningen staat nu de plaats van je eigen bedrijf.
+- Demobedrijf: alle auto's hebben opties en technische gegevens, zodat de prijskaarten vol staan. Een bestaand demobedrijf wordt bij het opstarten vanzelf aangevuld; wat je zelf hebt ingevuld blijft staan.
+
+In 0.8.17:
 
 - Prijskaarten: de opties komen vanzelf uit Autotelex (opties, pakketten en accessoires). Onderscheidende opties en de highlights uit je advertentie komen groot op de kaart. Pas je de opties zelf aan, dan blijven jouw aanpassingen staan.
 - Uit Autotelex en de RDW komen nu ook carrosserie, cilinders, motorinhoud, vermogen, verbruik, CO₂, trekgewicht, bekleding en energielabel (als ze nog leeg zijn).
