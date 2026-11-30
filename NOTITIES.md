@@ -1,4 +1,8 @@
-TORQO 0.8.19
+TORQO 0.8.20
+
+- Handleiding aangevuld: het financieringsvoorbeeld op de offerte, de inhoud van het afleverpakket op de documenten, de koopovereenkomst van 2 pagina's met je handtekening en het documentkenmerk (en wat je doet als "Kenmerk klopt niet" verschijnt), en het demobedrijf om TORQO te laten zien.
+
+In 0.8.19:
 
 - Je eigen handtekening op de documenten: bij Instellingen → Mijn account → Mijn handtekening teken je hem met de muis of een pen, of kies je een foto of scan van je handtekening op papier. TORQO haalt het papier weg en snijdt hem netjes bij. Daarna staat hij vanzelf op de koopovereenkomst, het proefritformulier en het afleverbewijs waar jij de verkoper bent; alleen de klant tekent nog. Opslaan doe je met je wachtwoord; met een vinkje zet je het aan of uit.
 - Tekenen op het scherm met de klant: de handtekening van de verkoper staat al klaar.
