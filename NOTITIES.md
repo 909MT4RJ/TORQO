@@ -1,4 +1,10 @@
-TORQO 0.8.18
+TORQO 0.8.19
+
+- Je eigen handtekening op de documenten: bij Instellingen → Mijn account → Mijn handtekening teken je hem met de muis of een pen, of kies je een foto of scan van je handtekening op papier. TORQO haalt het papier weg en snijdt hem netjes bij. Daarna staat hij vanzelf op de koopovereenkomst, het proefritformulier en het afleverbewijs waar jij de verkoper bent; alleen de klant tekent nog. Opslaan doe je met je wachtwoord; met een vinkje zet je het aan of uit.
+- Tekenen op het scherm met de klant: de handtekening van de verkoper staat al klaar.
+- Een beheerder kan de handtekening van een medewerker verwijderen (Instellingen → Medewerkers → Wijzigen), bijvoorbeeld bij vertrek.
+
+In 0.8.18:
 
 - Offerte en koopovereenkomst: wat er in het afleverpakket zit, staat er nu als duidelijk lijstje met vinkjes onder (APK, op naam stellen, brandstof, garantie enzovoort).
 - Koopovereenkomst: bij de handtekeningen staat nu de plaats van je eigen bedrijf.
