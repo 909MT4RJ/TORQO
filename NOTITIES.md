@@ -1,4 +1,8 @@
-TORQO 0.8.20
+TORQO 0.8.21
+
+- Je handtekening staat nu met de letters op de lijn, zoals op papier: lussen en een lange haal hangen eronder. Heb je je handtekening al opgeslagen? Sla hem één keer opnieuw op (Instellingen → Mijn account → Nieuwe handtekening), dan staat hij goed.
+
+In 0.8.20:
 
 - Handleiding aangevuld: het financieringsvoorbeeld op de offerte, de inhoud van het afleverpakket op de documenten, de koopovereenkomst van 2 pagina's met je handtekening en het documentkenmerk (en wat je doet als "Kenmerk klopt niet" verschijnt), en het demobedrijf om TORQO te laten zien.
 
