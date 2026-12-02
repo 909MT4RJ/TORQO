@@ -1,4 +1,11 @@
-TORQO 0.8.21
+TORQO 0.8.22
+
+- Back-up terugzetten is veiliger: TORQO controleert een back-up eerst helemaal (is hij heel, is hij van TORQO, komt hij niet uit een nieuwere versie) voordat er iets wordt vervangen. Klopt er iets niet, dan blijft alles zoals het was en zie je wat er mis is.
+- Documenten met veel inhoud (veel extra's, een inruil, financiering en een lange opmerking) passen nu vanzelf op het A4: de inhoud wordt iets kleiner gemaakt. Het voorbeeld op het scherm en de print zijn gelijk.
+- Heb je geen eigen logo ingesteld, dan staat de naam van je bedrijf bovenaan de documenten en prijskaarten, in plaats van het TORQO-logo.
+- Je eigen handtekening komt alleen op een document als jij zelf de verkoper bent én bent ingelogd, en hij staat netter op de lijn.
+
+In 0.8.21:
 
 - Je handtekening staat nu met de letters op de lijn, zoals op papier: lussen en een lange haal hangen eronder. Heb je je handtekening al opgeslagen? Sla hem één keer opnieuw op (Instellingen → Mijn account → Nieuwe handtekening), dan staat hij goed.
 
