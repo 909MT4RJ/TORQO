@@ -1,4 +1,10 @@
-TORQO 0.8.22
+TORQO 0.8.23
+
+- Kies de stijl van je documenten en prijskaarten: naast Klassiek zijn er nu vijf stijlen, elk met een eigen indeling. Modern (met een zijbalk), Premium (een presentatie met grote foto en goudlijnen), Compact (een formulier met genummerde vakken), Sportief (banen met een groot kenteken en vette cijfers) en Vriendelijk (afgeronde kaarten met persoonlijke kopjes). Ze gelden voor de offerte, de koopovereenkomst, het proefritformulier, het afleverbewijs en de prijskaarten. De inhoud en de voorwaarden zijn in elke stijl precies gelijk.
+- Kiezen doe je bij Instellingen → Bedrijfsgegevens → "Stijl van documenten en prijskaarten" (alleen een beheerder). Met "Groot bekijken" zie je eerst een voorbeeld. Je huiskleur wordt in de stijl gebruikt. Wie niets kiest, houdt Klassiek.
+- De pdf en de print zijn nu precies gelijk aan het voorbeeld op het scherm. Bij heel volle documenten wordt de inhoud daardoor soms iets kleiner gemaakt, zodat alles op het A4 past.
+
+In 0.8.22:
 
 - Back-up terugzetten is veiliger: TORQO controleert een back-up eerst helemaal (is hij heel, is hij van TORQO, komt hij niet uit een nieuwere versie) voordat er iets wordt vervangen. Klopt er iets niet, dan blijft alles zoals het was en zie je wat er mis is.
 - Documenten met veel inhoud (veel extra's, een inruil, financiering en een lange opmerking) passen nu vanzelf op het A4: de inhoud wordt iets kleiner gemaakt. Het voorbeeld op het scherm en de print zijn gelijk.
