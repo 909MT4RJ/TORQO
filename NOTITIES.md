@@ -1,4 +1,4 @@
-TORQO 0.8.25
+TORQO 0.8.26
 
 - Onderhoudsversie: geen wijzigingen in het programma ten opzichte van 0.8.23.
 
