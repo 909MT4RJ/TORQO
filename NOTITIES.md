@@ -1,4 +1,8 @@
-TORQO 0.8.27
+TORQO 0.8.28
+
+- Proefaanmelding: in de proefperiode meldt TORQO één keer de bedrijfsnaam, plaats, telefoon en het e-mailadres aan bij TORQO, zodra de bedrijfsgegevens zijn ingevuld. Klant- en autogegevens gaan nooit mee.
+
+In 0.8.27:
 
 - Proefperiode: zonder licentiecode werkt TORQO 90 dagen volledig, gerekend vanaf de eerste start. Bovenin staat hoeveel dagen er nog over zijn. Daarna staat TORQO op alleen lezen tot er een licentiecode is ingevuld; inzien en exporteren blijft altijd mogelijk.
 
