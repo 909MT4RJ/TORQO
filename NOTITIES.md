@@ -1,6 +1,6 @@
-TORQO 0.8.26
+TORQO 0.8.27
 
-- Onderhoudsversie: geen wijzigingen in het programma ten opzichte van 0.8.23.
+- Proefperiode: zonder licentiecode werkt TORQO 90 dagen volledig, gerekend vanaf de eerste start. Bovenin staat hoeveel dagen er nog over zijn. Daarna staat TORQO op alleen lezen tot er een licentiecode is ingevuld; inzien en exporteren blijft altijd mogelijk.
 
 In 0.8.23:
 
